@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       katex:
-        specifier: 0.16.38
-        version: 0.16.38
+        specifier: 0.18.2
+        version: 0.18.2
       markdown-it-mathjax3:
         specifier: 5.2.0
         version: 5.2.0
@@ -638,8 +638,8 @@ packages:
   html-void-elements@3.0.0:
     resolution: {integrity: sha512-bEqo66MRXsUGxWHV5IP0PUiAWwoEjba4VCzg0LjFJBpchPaTfyfCKTG6bc5F8ucKec3q5y6qOdGyYTSBEvhCrg==}
 
-  katex@0.16.38:
-    resolution: {integrity: sha512-cjHooZUmIAUmDsHBN+1n8LaZdpmbj03LtYeYPyuYB7OuloiaeaV6N4LcfjcnHVzGWjVQmKrxxTrpDcmSzEZQwQ==}
+  katex@0.18.2:
+    resolution: {integrity: sha512-3snve4y0SXTMequLim1FMiPvLGElySam0blN5xQZBqEY3lOJz1TnuaaiugnBZBqHzlSAGmFTYL7MCQkORuLKCA==}
     hasBin: true
 
   magic-string@0.30.21:
@@ -1300,7 +1300,7 @@ snapshots:
 
   html-void-elements@3.0.0: {}
 
-  katex@0.16.38:
+  katex@0.18.2:
     dependencies:
       commander: 8.3.0
 
